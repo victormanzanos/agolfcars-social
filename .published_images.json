@@ -887,5 +887,19 @@
   "card": "s013-spanish-moss-oak-story.jpg",
   "src": "s013-spanish-moss-oak.jpg",
   "phash": "34375819986258221862194124119358334068917862384"
+ },
+ {
+  "date": "2026-11-28",
+  "kind": "post",
+  "card": "83-annual-checkup.jpg",
+  "src": "83-annual-checkup.jpg",
+  "phash": "5300622179954268722726045478362503931071492522535458067138828225599504383"
+ },
+ {
+  "date": "2026-11-28",
+  "kind": "story",
+  "card": "s014-lake-sunset-story.jpg",
+  "src": "s014-lake-sunset.jpg",
+  "phash": "1725535316971080219966629753959577984245181980879072672120591930626048"
  }
 ]
