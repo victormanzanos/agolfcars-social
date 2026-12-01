@@ -11,3 +11,5 @@ reales/*
 raw/[0-9][0-9]-*.jpg
 raw/[0-9][0-9][0-9]-*.jpg
 raw/s[0-9][0-9][0-9]-*.jpg
+.fb_blog_shared.json
+incoming/
