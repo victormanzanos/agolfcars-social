@@ -15,7 +15,7 @@ Reglas de captions (Constitución Art. I):
 
 ---
 
-## 242 POSTS
+## 245 POSTS
 
 ### `01-welcome.jpg`
 Welcome to Art's Golf Cars, Central Florida's premier golf car dealership. 🌴
@@ -1660,6 +1660,33 @@ Have the make, model and year, the serial number, gas or electric and the voltag
 Parts & Accessories, link in bio. Rather have our Service Center install it? Call (863) 439-5431.
 
 #ArtsGolfCars #golfcart #golfcartparts #golfcartaccessories #CentralFlorida #Dundee #TheArtOfTheDrive
+
+### `252-club-car-or-evolution.jpg`
+Club Car or Evolution? Start with your day, not the badge. 🛺
+
+Club Car's Onward family comes in 2, 4 and 6 seat layouts. Evolution's D5 series comes in 4, 2+2, 4+2 and 6 seats with lithium power. Think about where you drive, who rides along and where you will charge, then compare.
+
+Read the side by side guide, link in bio, or call (863) 439-5431.
+
+#ArtsGolfCars #ClubCar #Evolution #GolfCart #DundeeFL #PolkCounty #FloridaLiving
+
+### `253-rv-resort-cart.jpg`
+Wintering in an RV resort? Ask for the cart rules first. 🌴
+
+Park roads and public roads are not the same thing. Check what your park allows, and remember that on a public street a golf cart may only use roads designated for it.
+
+Our guide is at the link in bio. Questions? (863) 439-5431.
+
+#ArtsGolfCars #RVResort #Snowbirds #GolfCart #FloridaRVLife #PolkCounty #DundeeFL
+
+### `254-will-it-fit-garage.jpg`
+Will it fit in the garage? Get the tape measure out before a cart comes home. 📏
+
+Length, width and height with the roof on can change a lot between a two seater and a six seater, and between standard and lifted. Measure the clear door opening, not the door panel.
+
+Size guide at the link in bio, or call (863) 439-5431.
+
+#ArtsGolfCars #ClubCar #GolfCart #GolfCartShopping #GolfCartLife #DundeeFL #FloridaLiving
 
 ## STORIES
 
