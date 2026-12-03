@@ -908,5 +908,19 @@
   "card": "s015-wetland-florida-story.jpg",
   "src": "s015-wetland-florida.jpg",
   "phash": "21712728385311059836817282791388845121418098652036726671314310962108838707191"
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "post",
+  "card": "84-battery-health-check.jpg",
+  "src": "84-battery-health-check.jpg",
+  "phash": "5654003780945496526743665220267507616516671688556991024401810231071158042624"
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "story",
+  "card": "s016-citrus-grove-story.jpg",
+  "src": "s016-citrus-grove.jpg",
+  "phash": "3977134947100719677600410437696666352039776202230622161299714853072351982"
  }
 ]
