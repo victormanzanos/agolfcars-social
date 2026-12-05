@@ -922,5 +922,19 @@
   "card": "s016-citrus-grove-story.jpg",
   "src": "s016-citrus-grove.jpg",
   "phash": "3977134947100719677600410437696666352039776202230622161299714853072351982"
+ },
+ {
+  "date": "2026-12-04",
+  "kind": "post",
+  "card": "85-tires-matter.jpg",
+  "src": "85-tires-matter.jpg",
+  "phash": "87070004220173575258024476210093669593939268026538087396297849434657673115654"
+ },
+ {
+  "date": "2026-12-04",
+  "kind": "story",
+  "card": "s017-marina-boats-story.jpg",
+  "src": "s017-marina-boats.jpg",
+  "phash": "2744185843552882151600645871950092192776184"
  }
 ]
