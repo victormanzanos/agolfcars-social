@@ -936,5 +936,19 @@
   "card": "s017-marina-boats-story.jpg",
   "src": "s017-marina-boats.jpg",
   "phash": "2744185843552882151600645871950092192776184"
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "post",
+  "card": "86-charger-check.jpg",
+  "src": "86-charger-check.jpg",
+  "phash": "86398707612807127768940148830903246204171880551139772179310073174755402317567"
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "story",
+  "card": "s018-beach-boardwalk-story.jpg",
+  "src": "s018-beach-boardwalk.jpg",
+  "phash": "118476930923523347355314278517295559638010159885372321677539082234"
  }
 ]
