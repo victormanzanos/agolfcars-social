@@ -122,6 +122,10 @@ def real_collect():
         base, ext = os.path.splitext(name)
         if ext.lower() not in IMG_EXT:
             continue
+        # WHY: la copia ya publicada (nombre + "-" + 8 hex del sha1) vuelve a esta carpeta con la
+        # sincronizacion de GitHub; sin este filtro se publicaria la misma foto otra vez.
+        if re.search(r"-[0-9a-f]{8}$", base):
+            continue
         cap_file = os.path.join(TDIR, base + ".txt")
         cap = open(cap_file, encoding="utf-8").read().strip() if os.path.exists(cap_file) else DEFAULT_REAL_CAPTION
         out.append((path, cap))
@@ -158,6 +162,16 @@ def gh_upload(local_path, remote_name, folder="reales"):
     if r.returncode != 0:
         raise RuntimeError(f"gh upload failed: {r.stderr.strip()[:300]}")
     return f"{RAW}/{remote_path}"
+
+# WHY (Victor, 7-dic-2026): una foto de entrega puede llevar SU story (la misma foto en 9:16).
+# Vive en reales/stories/<mismo nombre>.jpg: una subcarpeta, para que real_collect no la
+# tome por otro post. Es la excepcion pedida a la regla de no repetir foto en post y story.
+REAL_STORY_DIR = os.path.join(TDIR, "stories")
+
+def real_story_for(real_path):
+    """Ruta de la story propia de una foto real, o None si no tiene."""
+    p = os.path.join(REAL_STORY_DIR, os.path.basename(real_path))
+    return p if os.path.isfile(p) else None
 
 def archive_real(path):
     os.makedirs(DONE_DIR, exist_ok=True)
@@ -645,7 +659,8 @@ def main():
 
     if do_real:
         print(f"NEXT = FOTO REAL: {os.path.basename(real_path)}  (since_real={s.get('since_real',0)} ≥ {REAL_EVERY})")
-        print(f"--- CAPTION ---\n{real_cap}\n---  (story: {sf})")
+        _rs = real_story_for(real_path)
+        print(f"--- CAPTION ---\n{real_cap}\n---  (story: {'PROPIA ' + os.path.basename(_rs) if _rs else sf})")
     else:
         _ix = image_index()
         print(f"NEXT = POST MARCA: {pf}  [foto: {_ix.get(pf,{}).get('src','?')}]"
@@ -699,6 +714,8 @@ def main():
 
     # ── Publicar POST ──────────────────────────────────────────────────────
     is_real = False
+    own_story = real_story_for(real_path) if do_real else None   # antes de archivar la foto
+    own_story_ok = False
     if do_real:
         try:
             h = hashlib.sha1(open(real_path, "rb").read()).hexdigest()[:8]
@@ -746,14 +763,32 @@ def main():
         sr = {"error": "story ya publicada hoy"}
     else:
         time.sleep(random.randint(20, 120))  # gap humano antes del story
+        if is_real and own_story:
+            # Si la subida falla, sale la story de marca del dia (story_url sin cambiar).
+            try:
+                sb, sx = os.path.splitext(os.path.basename(own_story))
+                sh = hashlib.sha1(open(own_story, "rb").read()).hexdigest()[:8]
+                # WHY carpeta aparte: lo subido a "reales" vuelve a la carpeta local y entraria como post
+                story_url = gh_upload(own_story, f"{sb}-story-{sh}{sx.lower()}", folder="reales-stories")
+                own_story_ok = True
+                time.sleep(5)
+            except Exception as e:
+                print("Story propia de la foto real no subida, sale la de marca:", e)
         sr = publish_image(story_url, story=True)
     story_ok = bool(sr.get("permalink") or sr.get("id"))
     if story_ok:
         s["story_date"] = today; save_state(s)
-    if story_ok:
+    if story_ok and own_story_ok:
+        # WHY: la tarjeta de marca NO ha salido: ni avanza la rotacion ni cuenta para los 360 dias
+        os.makedirs(DONE_DIR, exist_ok=True)
+        sb, sx = os.path.splitext(os.path.basename(own_story))
+        os.rename(own_story, os.path.join(DONE_DIR, f"{sb}-story{sx}"))
+        own_story = os.path.join(DONE_DIR, f"{sb}-story{sx}")
+    elif story_ok:
         s["story"] = story_idx
         save_state(s)
         ledger_add(sf, "story", today)
+    if story_ok:
         # Espejo de la story a la Pagina de Facebook (no-op si no hay token).
         fb_mirror_story(story_url)
 
@@ -768,7 +803,7 @@ def main():
             if post_ok else
             "⚠️ FALLO al publicar — Instagram Art's Golf Cars (revisar)")
     post_path  = real_path if is_real else os.path.join(LOCAL, "posts", pf)
-    story_path = os.path.join(LOCAL, "stories", sf)
+    story_path = own_story if own_story_ok else os.path.join(LOCAL, "stories", sf)
     kind = "Foto real (drop folder)" if is_real else f"Post {s['post']}/{len(POSTS)}"
     email_summary(
         f"<p>Publicado hoy en <b>@agolfcars</b> · <b>{kind}</b>:</p>"
