@@ -15,7 +15,7 @@ Reglas de captions (Constitución Art. I):
 
 ---
 
-## 245 POSTS
+## 246 POSTS
 
 ### `01-welcome.jpg`
 Welcome to Art's Golf Cars, Central Florida's premier golf car dealership. 🌴
@@ -1687,6 +1687,15 @@ Length, width and height with the roof on can change a lot between a two seater 
 Size guide at the link in bio, or call (863) 439-5431.
 
 #ArtsGolfCars #ClubCar #GolfCart #GolfCartShopping #GolfCartLife #DundeeFL #FloridaLiving
+
+### `255-onward-street-legal-lsv.jpg`
+Past the community gate? Then the question is which vehicle may use that street. 🚦
+
+In Florida that is a low-speed vehicle: top speed above 20 and up to 25 mph, titled, registered and insured, on streets posted 35 mph or less. Club Car sells LSV models of its own. Evolution lists an optional LSV package on some D5 carts, so confirm the exact setup and paperwork before you pay.
+
+Full guide at the link in bio, or call (863) 439-5431.
+
+#ArtsGolfCars #ClubCar #Evolution #StreetLegal #LSV #GolfCart #FloridaLiving
 
 ## STORIES
 
