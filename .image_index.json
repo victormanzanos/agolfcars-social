@@ -2847,5 +2847,15 @@
   "src": "255-onward-street-legal-lsv.jpg",
   "phash": "411376139330160915306658287536981041660675656588671093403811839",
   "kind": "post"
+ },
+ "s223-florida-storm-story.jpg": {
+  "src": "s223-florida-storm.jpg",
+  "phash": "14021915717807411478570763248532126563492828174046799002792872840965103026176",
+  "kind": "story"
+ },
+ "s224-florida-home-garage-story.jpg": {
+  "src": "s224-florida-home-garage.jpg",
+  "phash": "115742593282467974354325591561378948304727230155916120531839312038334855282672",
+  "kind": "story"
  }
 }

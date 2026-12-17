@@ -2571,3 +2571,9 @@ Palms reaching for the sky
 
 ### `s225-palms-breeze-story.jpg`
 Palms in the afternoon breeze
+
+### `s223-florida-storm-story.jpg`
+A Florida storm lights up the night sky
+
+### `s224-florida-home-garage-story.jpg`
+Home and garage in a Central Florida neighborhood
