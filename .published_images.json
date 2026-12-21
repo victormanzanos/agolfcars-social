@@ -992,5 +992,19 @@
   "card": "s021-tropical-road-story.jpg",
   "src": "s021-tropical-road.jpg",
   "phash": "56991688090336281433026389901260730428801232162222349660831887018423633248383"
+ },
+ {
+  "date": "2026-12-20",
+  "kind": "post",
+  "card": "90-delivery-to-your-door.jpg",
+  "src": "90-delivery-to-your-door.jpg",
+  "phash": "54772676051025403242706544449477046220623208759791649733158758167317892864"
+ },
+ {
+  "date": "2026-12-20",
+  "kind": "story",
+  "card": "s022-storm-clouds-story.jpg",
+  "src": "s022-storm-clouds.jpg",
+  "phash": "50546843410207749741336871539943137208490435148250443471025610057927912063456"
  }
 ]
