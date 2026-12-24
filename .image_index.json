@@ -2857,5 +2857,15 @@
   "src": "s224-florida-home-garage.jpg",
   "phash": "115742593282467974354325591561378948304727230155916120531839312038334855282672",
   "kind": "story"
+ },
+ "247-evolution-lifted-or-not.jpg": {
+  "src": "247-evolution-lifted-or-not.jpg",
+  "phash": "13817183600033283057781020551680979833849195352908791105555700939489279",
+  "kind": "post"
+ },
+ "s226-battery-bay-story-story.jpg": {
+  "src": "s226-battery-bay-story.jpg",
+  "phash": "114917487457399831845114750688457628861818664523982277818189741942995408585215",
+  "kind": "story"
  }
 }

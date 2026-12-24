@@ -15,7 +15,7 @@ Reglas de captions (Constitución Art. I):
 
 ---
 
-## 246 POSTS
+## 247 POSTS
 
 ### `01-welcome.jpg`
 Welcome to Art's Golf Cars, Central Florida's premier golf car dealership. 🌴
@@ -1697,6 +1697,13 @@ Full guide at the link in bio, or call (863) 439-5431.
 
 #ArtsGolfCars #ClubCar #Evolution #StreetLegal #LSV #GolfCart #FloridaLiving
 
+### `247-evolution-lifted-or-not.jpg`
+Lifted or not? Depends on your driveway. 🛞
+Club Car says its lifted Onward gives more ground clearance for curbs and uneven driveways, while the non-lifted cart rides smoother on flat ground and is easier to step into. Evolution offers the non-lifted Ranger and the lifted Maverick. Smooth streets and the course, go non-lifted. Gravel and curbs, go lifted. Try both at our shop in Dundee.
+Link in bio or call (863) 439-5431.
+
+#ArtsGolfCars #ClubCar #Evolution #LiftedGolfCart #GolfCart #CentralFlorida #GolfCartsForSale
+
 ## STORIES
 
 ### `01-welcome-story.jpg`
@@ -2577,3 +2584,6 @@ A Florida storm lights up the night sky
 
 ### `s224-florida-home-garage-story.jpg`
 Home and garage in a Central Florida neighborhood
+
+### `s226-battery-bay-story-story.jpg`
+Under the seat: the battery bay
