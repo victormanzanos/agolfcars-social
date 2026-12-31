@@ -1034,5 +1034,19 @@
   "card": "s024-florida-palm-trees-story.jpg",
   "src": "s024-florida-palm-trees.jpg",
   "phash": "26565087258317062328544924983683750635287402425629823517851647"
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "post",
+  "card": "93-sunset-cruise.jpg",
+  "src": "93-sunset-cruise.jpg",
+  "phash": "56992288548245016764384440640342599100186934871857402964160331756697134003199"
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "story",
+  "card": "s025-golf-course-palm-trees-story.jpg",
+  "src": "s025-golf-course-palm-trees.jpg",
+  "phash": "112233605409629641427623559947319448186380913330082787394087737096105669689343"
  }
 ]
