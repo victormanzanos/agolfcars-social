@@ -15,7 +15,7 @@ Reglas de captions (Constitución Art. I):
 
 ---
 
-## 247 POSTS
+## 249 POSTS
 
 ### `01-welcome.jpg`
 Welcome to Art's Golf Cars, Central Florida's premier golf car dealership. 🌴
@@ -1704,6 +1704,20 @@ Link in bio or call (863) 439-5431.
 
 #ArtsGolfCars #ClubCar #Evolution #LiftedGolfCart #GolfCart #CentralFlorida #GolfCartsForSale
 
+### `256-towing-lift-shop.jpg`
+Cart acting up? Don't tow it yourself. 🛠️
+Our Service Center in Dundee has the shop, tools and know-how to get your golf car back on the road. Whether it is a battery, a drivetrain or a general checkup, bring it in and let our technicians take a look.
+Link in bio or call (863) 439-5431.
+
+#ArtsGolfCars #ClubCar #GolfCartService #GolfCartRepair #CentralFlorida #Dundee #TheArtOfTheDrive
+
+### `261-utility-cart-estate.jpg`
+More than a golf cart: utility models that work as hard as you do. 🌴
+Moving around a large property, a community or a resort takes a cart built for the job. Ask our team in Dundee which Club Car fits how you use it, new or pre-owned.
+Link in bio or call (863) 439-5431.
+
+#ArtsGolfCars #ClubCar #UtilityVehicle #GolfCart #CentralFlorida #GolfCartsForSale #TheArtOfTheDrive
+
 ## STORIES
 
 ### `01-welcome-story.jpg`
@@ -2587,3 +2601,45 @@ Home and garage in a Central Florida neighborhood
 
 ### `s226-battery-bay-story-story.jpg`
 Under the seat: the battery bay
+
+### `s228-golden-hour-course-story.jpg`
+Golden hour on the course
+
+### `s229-palms-blue-sky-story.jpg`
+Palms against a blue Florida sky
+
+### `s231-miami-palms-story.jpg`
+Palm trees and sunshine
+
+### `s234-px32270936-story.jpg`
+A Florida neighborhood next to the fairway
+
+### `s235-px10497629-story.jpg`
+Tools on the wall: the Service Center spirit
+
+### `s236-px16243260-story.jpg`
+Wrenches, ready for work
+
+### `s238-px29059622-story.jpg`
+Sunset over a Central Florida lake
+
+### `s239-px4398355-story.jpg`
+Red flag on the green
+
+### `s240-px9207746-story.jpg`
+A quiet fairway landscape
+
+### `s241-px8406992-story.jpg`
+A palm-lined residential street
+
+### `s242-px19809411-story.jpg`
+Storm clouds over a palm tree
+
+### `s243-px8239966-story.jpg`
+Lightning over the palms
+
+### `s244-px19334920-story.jpg`
+Dramatic sunset over the green
+
+### `s245-px6871-story.jpg`
+Fog rolling over the course
